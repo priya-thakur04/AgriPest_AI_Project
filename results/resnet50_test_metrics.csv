@@ -1,0 +1,6 @@
+Metric,Score
+Test Accuracy,0.6356602856006013
+Macro Precision,0.5619100022090043
+Macro Recall,0.6279885446690849
+Macro F1-score,0.5784538373248832
+Weighted F1-score,0.6464593493597754

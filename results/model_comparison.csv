@@ -1,0 +1,7 @@
+Metric,ResNet50,MobileNetV3,Better Model
+Test Accuracy (%),63.57,61.72,ResNet50
+Macro Precision,0.5619,0.5442,ResNet50
+Macro Recall,0.628,0.6079,ResNet50
+Macro F1-score,0.5785,0.5595,ResNet50
+Weighted F1-score,0.6465,0.623,ResNet50
+Training Time (minutes),46.18,26.57,ResNet50
